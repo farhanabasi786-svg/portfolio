@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — CodeAlpha Task 2</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="logo" href="#top">Portfolio</a>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-sm" href="#contact">Hire me</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-inner card">
+          <p class="eyebrow">CodeAlpha · Full Stack</p>
+          <h1>Hi — I&apos;m <span class="accent">Your Name</span></h1>
+          <p class="lead">
+            I build responsive web apps with clean UI and reliable backends. Recent work includes a simple
+            e‑commerce storefront (Express + MySQL).
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <aside class="hero-aside card">
+          <div class="stat">
+            <span class="stat-value">Task 2</span>
+            <span class="stat-label">Portfolio site</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Task 1</span>
+            <span class="stat-label">E‑commerce MVP</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="section card">
+        <h2>About</h2>
+        <p>
+          I&apos;m pursuing the CodeAlpha internship track focusing on REST APIs, authentication, relational
+          databases, and accessible frontends. I enjoy turning requirements into minimal, demonstrable demos.
+        </p>
+      </section>
+
+      <section id="skills" class="section card">
+        <h2>Skills</h2>
+        <div class="chips">
+          <span class="chip">HTML / CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Node.js · Express</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">JWT &amp; Cookies</span>
+          <span class="chip">Responsive UI</span>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <p>Replace cards with screenshots and repo links.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project card">
+            <h3>E‑commerce store (Task 1)</h3>
+            <p>Products, JWT auth, cart, and checkout with MySQL transactions.</p>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noreferrer">Repository</a>
+            </div>
+          </article>
+          <article class="project card">
+            <h3>Portfolio website (Task 2)</h3>
+            <p>Single-page responsive layout with semantic HTML and modular CSS.</p>
+            <div class="project-links">
+              <a href="#top">Live</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section card contact">
+        <h2>Contact</h2>
+        <p>Swap these with your profiles.</p>
+        <div class="contact-actions">
+          <a class="btn" href="mailto:you@example.com">Email</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>&copy; <span id="year"></span> Your Name · CodeAlpha</span>
+      <span>Built as Task 2 starter</span>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
